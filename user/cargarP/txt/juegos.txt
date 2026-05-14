@@ -1,0 +1,5 @@
+69a75ee141ca5;peines 1;mi descri 3;capilar;300;peines1_1.jpeg;peines1_2.jpeg;peines1_3.jpeg
+69a75f202966e;peine 2;qqweqweqweqwe;desechables;4000;peine2_1.jpeg;peine2_2.jpeg;peine2_3.jpeg
+69a77dea68ce8;ensayo;asdasdasdasd;tijeras;2222;ensayo_1.jpeg;ensayo_2.jpeg;ensayo_3.jpeg
+69a77e054f38e;ero;wdasdasdasd;barberia;2222;ero_1.jpeg;ero_2.jpeg;ero_3.jpeg
+69a78030d2bc7;pes;asdasd;barberia;12312;pes_1.jpeg;pes_2.jpeg;pes_3.jpeg

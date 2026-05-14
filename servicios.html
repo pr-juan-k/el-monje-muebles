@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Productos/El Monje Muebles</title>
+
+  <meta content="El Monje Muebles Industriales. Fabricación de muebles industriales para el hogar. Ofrecemos servicio profesional de herrería: portones, canaletas, techos, rejas y todo tipo de trabajos de soldadura a medida." name="description">
+  <meta content="El Monje Muebles Industriales, muebles industriales, muebles para el hogar, servicio de herrería, herrería profesional, portones a medida, instalación de canaletas, techos, rejas, trabajos en soldadura, muebles de hierro y madera" name="keywords">
+  
+  <!-- Favicons -->
+  <link href="assets/img/productos/logo-1.jpeg" rel="icon">
+  <link href="assets/img/productos/logo-1.jpeg" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .titulo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .busqueda {
+      display: flex;
+      align-items: center;
+    }
+
+    .busqueda input[type="text"] {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .busqueda button {
+      margin-left: 5px;
+      padding: 5px 10px;
+      border: none;
+      background-color: #444;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .busqueda button:hover {
+      background-color: #666;
+    }
+  </style>
+
+<body class="index-page">
+
+  <!-- Menú lateral -->
+  
+
+  <header id="header" class="header dark-background d-flex flex-column"> 
+
+          <i class="header-toggle d-xl-none bi bi-list"></i>
+
+          <div class="profile-img">
+              <img src="assets/img/productos/logo-1.jpeg" alt="El Monje Logo" class="img-fluid rounded-circle">
+          </div>
+
+          <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+              <h4 style="text-align: center;">El Monje<br><small style="font-size: 0.6em;">Muebles Industriales</small></h4>
+          </a>
+        
+          <div class="social-links text-center">
+              <a href="https://www.facebook.com/Glamoursshoppp" class="facebook"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/glamour_shop_ok" class="instagram"><i class="bi bi-instagram"></i></a>
+              <a href="https://wa.me/5493816091872" class="whatsapp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+
+          <nav id="navmenu" class="navmenu">
+              <ul>
+                  <li><a href="#inicio"><i class="bi bi-house-door navicon"></i> Inicio</a></li>
+                  
+                  <li class="dropdown"><a href="#productos"><i class="bi bi-box-seam navicon"></i> <span>Muebles</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                      <ul>
+                          <li><a href="#productos">Ver Todos</a></li>
+                          <li><a href="#productos">Mesas y Escritorios</a></li>
+                          <li><a href="#productos">Estanterías y Racks</a></li>
+                          <li><a href="#productos">Barras y Banquetas</a></li>
+                          <li><a href="#productos">Muebles de Exterior</a></li>
+                      </ul>
+                  </li>
+
+                  <li class="dropdown"><a href="#servicios"><i class="bi bi-tools navicon"></i> <span>Herrería</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                      <ul>
+                          <li><a href="#servicios">Portones</a></li>
+                          <li><a href="#servicios">Rejas y Seguridad</a></li>
+                          <li><a href="#servicios">Techos y Tinglados</a></li>
+                          <li><a href="#servicios">Canaletas y Zinguería</a></li>
+                          <li><a href="#servicios">Soldadura en Obra</a></li>
+                      </ul>
+                  </li>
+
+                  <li><a href="#sobrenosotros"><i class="bi bi-people navicon"></i> Sobre nosotros</a></li>
+                  <li><a href="carrito.html"><i class="bi bi-cart navicon"></i>Hacer Pedido</a></li>
+                  <li><a href="#comentario"><i class="bi bi-pencil-square navicon"></i> Presupuestos / Contacto</a></li>
+              </ul>
+          </nav>
+
+      </header>
+
+  <main class="main">
+
+    <!-- section de producto destacado -->
+    
+  
+
+<style>
+    /* Tu CSS existente */
+    #carouselProducto .carousel-indicators {
+        position: static; /* Esto es crucial para que se posicionen en el flujo normal del documento */
+        margin-top: 1rem;
+        /* Inicializamos el contador */
+        counter-reset: slide-counter;
+        /* Aseguramos que se centren */
+        justify-content: center; 
+    }
+
+    #carouselProducto .carousel-indicators [data-bs-target] {
+        /* Estilo base del círculo */
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: #ccc;
+        color: #fff;
+        font-weight: bold;
+        text-indent: 0;
+        margin: 0 5px;
+        opacity: 0.8;
+        transition: opacity .6s ease;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+        /* Flexbox para centrar el número */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #carouselProducto .carousel-indicators [data-bs-target]::before {
+        /* Incrementamos y mostramos el contador */
+        counter-increment: slide-counter;
+        content: counter(slide-counter);
+    }
+
+    #carouselProducto .carousel-indicators .active {
+        opacity: 1;
+        background-color: #343a40; /* Color de fondo para el indicador activo (dark) */
+    }
+    
+    /* Estilo para las flechas del carrusel para que resalten */
+    #carouselProducto .carousel-control-prev-icon,
+    #carouselProducto .carousel-control-next-icon {
+        background-color: rgba(0, 0, 0, 0.5);
+        border-radius: 50%;
+        padding: 1.2rem;
+    }
+
+    /* Opcional: Aumentar el tamaño de las flechas si lo deseas */
+    #carouselProducto .carousel-control-prev-icon,
+    #carouselProducto .carousel-control-next-icon {
+        width: 3rem; /* Más grande */
+        height: 3rem; /* Más grande */
+        background-size: 100% 100%; /* Ajusta el icono a la nueva talla */
+    }
+</style>
+
+
+
+    <!-- section de producto destacado -->                      
+
+     <!-- Sesion Productosn -->
+          <!-- Section inicio-->
+   
+
+    <!-- Sesion Productosn -->
+       <section id="servicios" class="about section" style="background-color: #4c0f577d; padding: 40px 0;">
+    <div class="container" data-aos="fade-up">
+
+        <div class="container section-title text-center mb-5" data-aos="fade-up">
+            <h2 class="text-white">Nuestros Servicios de Herrería</h2>
+            <p style="color: #ccc;">Hacé clic en cada servicio para ver detalles y trabajos realizados.</p>
+        </div>
+
+        <div class="row justify-content-center gy-4">
+
+            <!-- Servicio 1: Canaletas -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100 border-0 shadow" style="background-color: #222; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                    <!-- Botón/Área clickeable para desplegar -->
+                    <div data-bs-toggle="collapse" data-bs-target="#detalleCanaletas" aria-expanded="false" aria-controls="detalleCanaletas">
+                        <!-- FOTO PRINCIPAL -->
+                        <img src="assets/img/servicios/canaleta2.jpeg" class="card-img-top" alt="Instalación de Canaletas" style="height: 220px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="text-white mb-0">Canaletas y Zinguería <i class="bi bi-chevron-down ms-2 text-warning"></i></h5>
+                        </div>
+                    </div>
+
+                    <!-- Sección Desplegable -->
+                    <div class="collapse" id="detalleCanaletas">
+                        <div class="card-footer bg-dark border-0 p-3">
+                            <p class="text-white-50" style="font-size: 14px;">
+                                Instalación, reparación y mantenimiento de canaletas a medida. Usamos chapa galvanizada de alta resistencia para evitar filtraciones y proteger tus paredes de la humedad.
+                            </p>
+                            
+                            <!-- Carrusel automático (Cambia cada 3 segundos = 3000ms) -->
+                            <div id="carouselCanaletas" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                                <div class="carousel-inner rounded">
+                                    <!-- FOTO INTERNA 1 -->
+                                    <div class="carousel-item active">
+                                        <img src="assets/img/servicios/canaleta1.jpeg" class="d-block w-100" alt="Ejemplo Canaleta 1" style="height: 180px; object-fit: cover;">
+                                    </div>
+                                    <!-- FOTO INTERNA 2 -->
+                                    <div class="carousel-item">
+                                        <img src="assets/img/servicios/canaleta2.jpeg" class="d-block w-100" alt="Ejemplo Canaleta 2" style="height: 180px; object-fit: cover;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 2: Techos -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100 border-0 shadow" style="background-color: #222; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                    <div data-bs-toggle="collapse" data-bs-target="#detalleTechos" aria-expanded="false" aria-controls="detalleTechos">
+                        <!-- FOTO PRINCIPAL -->
+                        <img src="assets/img/servicios/techo1.jpeg" class="card-img-top" alt="Armado de Techos" style="height: 220px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="text-white mb-0">Techos para Hogar <i class="bi bi-chevron-down ms-2 text-warning"></i></h5>
+                        </div>
+                    </div>
+
+                    <!-- Sección Desplegable -->
+                    <div class="collapse" id="detalleTechos">
+                        <div class="card-footer bg-dark border-0 p-3">
+                            <p class="text-white-50" style="font-size: 14px;">
+                                Armado de estructuras metálicas y colocación de chapas (trapezoidal, acanalada o prepintada) para cocheras, galerías o ampliaciones. Soldaduras reforzadas y terminaciones impecables.
+                            </p>
+                            
+                            <!-- Carrusel automático -->
+                            <div id="carouselTechos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                                <div class="carousel-inner rounded">
+                                    <!-- FOTO INTERNA 1 -->
+                                    <div class="carousel-item active">
+                                        <img src="assets/img/servicios/techo2.jpeg" class="d-block w-100" alt="Ejemplo Techo 1" style="height: 180px; object-fit: cover;">
+                                    </div>
+                                    <!-- FOTO INTERNA 2 -->
+                                    <div class="carousel-item">
+                                        <img src="assets/img/servicios/techo3.jpeg" class="d-block w-100" alt="Ejemplo Techo 2" style="height: 180px; object-fit: cover;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 3: Tinglados -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100 border-0 shadow" style="background-color: #222; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                    <div data-bs-toggle="collapse" data-bs-target="#detalleTinglados" aria-expanded="false" aria-controls="detalleTinglados">
+                        <!-- FOTO PRINCIPAL -->
+                        <img src="assets/img/servicios/tinglado1.jpeg" class="card-img-top" alt="Fabricación de Tinglados" style="height: 220px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="text-white mb-0">Tinglados Industriales <i class="bi bi-chevron-down ms-2 text-warning"></i></h5>
+                        </div>
+                    </div>
+
+                    <!-- Sección Desplegable -->
+                    <div class="collapse" id="detalleTinglados">
+                        <div class="card-footer bg-dark border-0 p-3">
+                            <p class="text-white-50" style="font-size: 14px;">
+                                Fabricación y montaje de estructuras reticuladas para galpones, depósitos y talleres. Cálculo de materiales y ejecución rápida en obra. Proyectos a gran escala con la máxima seguridad.
+                            </p>
+                            
+                            <!-- Carrusel automático -->
+                            <div id="carouselTinglados" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                                <div class="carousel-inner rounded">
+                                    <!-- FOTO INTERNA 1 -->
+                                    <div class="carousel-item active">
+                                        <img src="assets/img/servicios/tinglado1.jpeg" class="d-block w-100" alt="Ejemplo Tinglado 1" style="height: 180px; object-fit: cover;">
+                                    </div>
+                                    <!-- FOTO INTERNA 2 -->
+                                    <div class="carousel-item">
+                                        <img src="assets/img/servicios/tinglado2.jpeg" class="d-block w-100" alt="Ejemplo Tinglado 2" style="height: 180px; object-fit: cover;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const products = Array.from(document.querySelectorAll('.product-item'));
+        const loadMoreBtn = document.getElementById('loadMoreBtn');
+        const searchInput = document.getElementById('searchInput');
+        
+        let visibleCount = 12;
+
+        function updateVisibility() {
+            let count = 0;
+            products.forEach((product) => {
+                const title = product.querySelector('.product-title').innerText.toLowerCase();
+                const searchTerm = searchInput.value.toLowerCase();
+                
+                if (title.includes(searchTerm)) {
+                    if (count < visibleCount) {
+                        product.style.display = 'block';
+                        count++;
+                    } else {
+                        product.style.display = 'none';
+                    }
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+
+            // Mostrar/Ocultar botón Ver Más
+            const filteredCount = products.filter(p => p.querySelector('.product-title').innerText.toLowerCase().includes(searchInput.value.toLowerCase())).length;
+            loadMoreBtn.style.display = (visibleCount >= filteredCount) ? 'none' : 'inline-block';
+        }
+
+        // Evento Ver Más
+        loadMoreBtn.addEventListener('click', () => {
+            visibleCount += 8;
+            updateVisibility();
+        });
+
+        // Evento Buscador
+        searchInput.addEventListener('input', () => {
+            visibleCount = 12; // Resetear al buscar
+            updateVisibility();
+        });
+
+        // Inicializar
+        updateVisibility();
+    });
+</script>
+
+  <style>
+    /* Estilos para que el buscador luzca profesional */
+    #productos .input-group .form-control:focus {
+        box-shadow: none;
+        border-color: #4c0f57;
+    }
+    #productos .dropdown-menu {
+        background-color: #222;
+    }
+    #productos .dropdown-item {
+        color: white;
+    }
+    #productos .dropdown-item:hover {
+        background-color: #4c0f57;
+    }
+    #productos .product-item {
+        transition: transform 0.3s;
+    }
+    #productos .product-item:hover {
+        transform: translateY(-5px);
+    }
+</style>
+    <!-- Sesion Producto -->
+
+    <!-- Sesion Producto -->
+
+  
+    
+
+    <!-- Testimonials Section 
+         <section id="testimonials" class="testimonials section light-background">
+
+          <div class="container section-title" data-aos="fade-up">
+            <h2>Testimonios</h2>
+            <p>Lo que dicen los profesionales de la belleza sobre nuestros productos y servicio</p>
+          </div><div class="container" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="swiper init-swiper">
+            <script type="application/json" class="swiper-config">
+              {
+                "loop": true,
+                "speed": 600,
+                "autoplay": {
+                  "delay": 5000
+                },
+                "slidesPerView": "auto",
+                "pagination": {
+                  "el": ".swiper-pagination",
+                  "type": "bullets",
+                  "clickable": true
+                },
+                "breakpoints": {
+                  "320": {
+                    "slidesPerView": 1,
+                    "spaceBetween": 40
+                  },
+                  "1200": {
+                    "slidesPerView": 3,
+                    "spaceBetween": 1
+                  }
+                }
+              }
+            </script>
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide">
+                <div class="testimonial-item">
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Estoy encantada con las tijeras de entresacar que compré. El filo es perfecto y llegaron súper rápido a mi salón. ¡Recomendadísimos!</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="Cliente 2">
+                  
+                  <h3>Lucía Fernández</h3>
+                  <h4>Estilista Profesional</h4>
+                </div>
+              </div><div class="swiper-slide">
+                <div class="testimonial-item">
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Conseguí la máquina Wahl que buscaba hace meses. Excelente atención y asesoramiento para equipar mi barbería.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="Cliente 1">
+                  <h3>Carlos Méndez</h3>
+                  <h4>Barbero - The King Cuts</h4>
+                </div>
+              </div><div class="swiper-slide">
+                <div class="testimonial-item">
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Los tintes y productos de keratina llegaron en perfecto estado. Me encanta la variedad de marcas profesionales que manejan.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="Cliente 3">
+                  <h3>Romina López</h3>
+                  <h4>Dueña de Salón de Belleza</h4>
+                </div>
+              </div><div class="swiper-slide">
+                <div class="testimonial-item">
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Genios los chicos. Compré un kit de inicio para mis prácticas de peluquería y la relación calidad-precio es insuperable.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="Cliente 4">
+                  <h3>Matías Gómez</h3>
+                  <h4>Estudiante de Peluquería</h4>
+                </div>
+              </div><div class="swiper-slide">
+                <div class="testimonial-item">
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Siempre repongo aquí mis insumos descartables y navajas. Son puntuales con los envíos y eso es clave para mi negocio.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="Cliente 5">
+                  <h3>John Larson</h3>
+                  <h4>Cliente Frecuente</h4>
+                </div>
+              </div></div>
+            <div class="swiper-pagination"></div>
+          </div>
+
+      </div>
+
+        </section>
+    Testimonials Section -->
+
+    <!-- comentario -->
+      
+    <!-- /comentario -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">El Monje Muebles</strong> <span>Derechos Reservado</span></p>
+      </div>
+      <div class="credits">
+       
+        Diseñado Por <a href="https://wa.me/5493816622764">Program.JK</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- Botón WhatsApp -->
+  <a href="https://wa.me/5493816091872" target="_blank" id="whatsapp-button" class="whatsapp-button d-flex align-items-center justify-content-center">
+<i class="bi bi-whatsapp"></i></a>
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

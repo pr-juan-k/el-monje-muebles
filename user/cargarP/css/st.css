@@ -1,0 +1,24 @@
+h2{
+    background-color:#18057f;
+    text-align: center;
+    padding-bottom: 0.3em;
+    color: aliceblue;
+}
+.col-auto{
+    text-align: center;
+    
+}
+.btn{
+    background-color: rgb(35, 141, 60);
+    border:rgb(35, 141, 60);
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: aliceblue;
+    background-color: black;
+    padding: 0.7em;
+    margin-top: 0.4em;
+
+}
